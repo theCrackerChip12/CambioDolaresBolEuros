@@ -1,0 +1,176 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #0b0f19;
+  font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+  color: #ffffff;
+}
+
+.conversor-container {
+  width: 100%;
+  max-width: 520px;
+  padding: 32px;
+  background-color: #121726;
+  border-radius: 14px;
+  text-align: left;
+}
+
+.conversor-container h1 {
+  margin: 0 0 22px 0;
+  font-size: 1.9rem;
+  font-weight: 800;
+  color: #ffffff;
+  letter-spacing: -0.5px;
+}
+
+/* Formulario en 2 columnas para alinear los dos select lado a lado */
+.conversor-form {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.campo-dolares {
+  grid-column: 1 / -1;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.campo-dolares label {
+  font-size: 0.9rem;
+  color: #9aa5b8;
+}
+
+.campo-dolares input {
+  width: 100%;
+  padding: 12px 16px;
+  background-color: #1b233a;
+  border: 1px solid transparent;
+  border-radius: 8px;
+  color: #ffffff;
+  font-size: 1.2rem;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+.campo-dolares input:focus {
+  border-color: #5ce1f6;
+}
+
+/* Píldoras de tipo de cambio (Bs. y EUR) */
+.campo-cambio {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 6px;
+  padding: 12px 14px;
+  background-color: #1b233a;
+  border-radius: 8px;
+  font-weight: 700;
+  font-size: 0.85rem;
+}
+
+.campo-cambio select {
+  background-color: transparent;
+  border: none;
+  font-weight: 700;
+  font-size: 0.95rem;
+  cursor: pointer;
+  outline: none;
+  color: inherit;
+}
+
+.campo-cambio select option {
+  background-color: #1b233a;
+  color: #ffffff;
+}
+
+/* Color cian para Bolivianos (primer .campo-cambio) */
+.campo-cambio:nth-of-type(2) {
+  color: #54d2f3;
+}
+
+/* Color dorado para Euros (segundo .campo-cambio) */
+.campo-cambio:nth-of-type(3) {
+  color: #f5b841;
+}
+
+/* Botón Aceptar (funciona tanto dentro como fuera del <form>) */
+.btn-aceptar {
+  grid-column: 1 / -1;
+  width: 100%;
+  padding: 14px;
+  margin-top: 4px;
+  background-color: #5ce1f6;
+  color: #0b0f19;
+  border: none;
+  border-radius: 8px;
+  font-size: 1.15rem;
+  font-weight: 800;
+  cursor: pointer;
+  transition: background-color 0.2s, transform 0.1s;
+}
+
+.conversor-form + .btn-aceptar {
+  margin-top: 16px;
+}
+
+.btn-aceptar:hover {
+  background-color: #7ee9fa;
+}
+
+.btn-aceptar:active {
+  transform: scale(0.99);
+}
+
+/* Caja de resultados */
+.resultado-box {
+  display: flex;
+  margin-top: 24px;
+  padding: 24px 28px;
+  background-color: #0e1320;
+  border-radius: 12px;
+}
+
+.resultado-box p {
+  flex: 1;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 2.8rem;
+  font-weight: 800;
+  line-height: 1.1;
+}
+
+.resultado-box p:first-child {
+  color: #54d2f3;
+}
+
+.resultado-box p:last-child {
+  grid-column: 2;
+  color: #f5b841;
+}
+
+/* Subtítulos automáticos debajo de cada resultado */
+.resultado-box p:first-child::after {
+  content: 'Bolivianos (Bs.)';
+  font-size: 0.9rem;
+  font-weight: 400;
+  color: #9aa5b8;
+}
+
+.resultado-box p:last-child::after {
+  content: 'Euros (EUR)';
+  font-size: 0.9rem;
+  font-weight: 400;
+  color: #9aa5b8;
+}
