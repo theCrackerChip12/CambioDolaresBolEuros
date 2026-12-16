@@ -9,7 +9,11 @@ body {
   justify-content: center;
   align-items: center;
   background-color: #0b0f19;
-  font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+  font-family:
+    "Segoe UI",
+    system-ui,
+    -apple-system,
+    sans-serif;
   color: #ffffff;
 }
 
@@ -116,7 +120,9 @@ body {
   font-size: 1.15rem;
   font-weight: 800;
   cursor: pointer;
-  transition: background-color 0.2s, transform 0.1s;
+  transition:
+    background-color 0.2s,
+    transform 0.1s;
 }
 
 .conversor-form + .btn-aceptar {
@@ -162,15 +168,20 @@ body {
 
 /* Subtítulos automáticos debajo de cada resultado */
 .resultado-box p:first-child::after {
-  content: 'Bolivianos (Bs.)';
+  content: "Bolivianos (Bs.)";
   font-size: 0.9rem;
   font-weight: 400;
   color: #9aa5b8;
 }
 
 .resultado-box p:last-child::after {
-  content: 'Euros (EUR)';
+  content: "Euros (EUR)";
   font-size: 0.9rem;
   font-weight: 400;
   color: #9aa5b8;
+}
+
+#enlace {
+  color: white;
+  font-size: 0.6rem;
 }

@@ -60,6 +60,7 @@ function Conversor() {
       </form>
 
       <Resultado bolivianos={bolivianos} euros={euros} />
+      <a id="enlace" href="https://github.com/theCrackerChip12/CambioDolaresBolEuros">Clickeame para ver el código</a>
     </main>
   );
 }
